@@ -406,3 +406,4 @@ of your project but using `CamelCase`. Don't forget to change this name in all
 places where it is referenced (executable(s), test(s) and benchmark(s)).
 
 Thanks again, and happy hacking!
+
